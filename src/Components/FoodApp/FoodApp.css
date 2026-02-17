@@ -1,0 +1,121 @@
+.Logo{
+    background-image: url('./assets/profile.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    padding: 20px;
+    color: white; 
+    
+}
+.Wrapper{
+    justify-content: center;
+    align-items: center;
+    min-height: 50vh;
+    position: relative;
+    background: red;
+    border-radius: 10px;
+    width: 400px;
+    left: 35%;
+    bottom: -20px;
+    display: flex;
+    overflow: hidden;
+    transition: height .2s ease;
+    background: transparent;
+}
+.Wrapper.active{
+    height: 520px;
+}
+.Wrapper .form-box{
+    width: 70%;
+    padding: 40px;
+}
+.Wrapper.active .form-box.login{
+    transition: none;
+    translate: 400px;
+}
+.Wrapper .form-box.register{
+    position: absolute;
+    transition: none;
+    translate: 400px;
+}
+.Wrapper.active .form-box.register{
+    transition: translate .18s ease;
+    translate: 0;
+}
+form h1{
+    font-size: 36px;
+    text-align: center;
+}
+form .input-box{
+    position: relative;
+    width: 100%;
+    height: 30px;
+    margin: 30px 0;
+    background: silver;
+}
+.input-box input{
+    width: 100%;
+    height: 100%;
+    background: transparent;
+    border: none;
+    outline: none;
+    border-radius: 40px;
+    font-size: 15px;
+    color: #fff;
+    padding: 5px 5px 5px 5px;
+}
+.input-box input::placeholder{
+    color: #fff;
+}
+.input-box .icon{
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    translate: 0 -50%;
+    font-size: 15px;
+
+}
+form .remember-forgot{
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+    margin: -15px 0 15px;
+}
+.remember-forgot label input{
+    accent-color: #fff;
+    margin-right: 4px;
+}
+.remember-forgot a{
+    color: #fff;
+    text-decoration: none;
+}
+.remember-forgot a:hover{
+    text-decoration: underline;
+}
+form button{
+    width: 100%;
+    height: 45px;
+    background: #fff;
+    border: none;
+    outline: none;
+    border-radius: 40px;
+    box-shadow: none;
+    cursor: pointer;
+    font-size: 16px;
+    color: #333;
+    font-weight: 700;
+}
+form .registration-link{
+    font-size: 14px;
+    text-align: center;
+    margin: 20px 0 15px;
+}
+.registration-link p a{
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+}
+.registration-link p a:hover{
+    text-decoration: underline;
+}

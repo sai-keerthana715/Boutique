@@ -1,0 +1,12 @@
+.layout {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background: url("https://www.toptal.com/designers/subtlepatterns/patterns/pw_maze_white.png");
+  background-size: cover;
+}
+
+.page-content {
+  flex: 1;
+  padding: 20px 40px;
+}
